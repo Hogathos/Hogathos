@@ -5,7 +5,7 @@
 Network Administration student, GRCC Winter 2027, building Iris, an agent observability proxy.
 
 <p align="center">
-  <a href="https://agentia-mechanici.pages.dev"><img src="https://img.shields.io/badge/Website-agentia--mechanici.pages.dev-blue?style=for-the-badge" alt="Website" /></a>
+  <a href="https://charlesbrugh.com"><img src="https://img.shields.io/badge/Website-charlesbrugh.com-blue?style=for-the-badge" alt="Website" /></a>
   <a href="https://github.com/Hogathos"><img src="https://img.shields.io/badge/GitHub-Hogathos-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://substack.com/@thehogsanctuary"><img src="https://img.shields.io/badge/Substack-%40thehogsanctuary-orange?style=for-the-badge&logo=substack&logoColor=white" alt="Substack" /></a>
   <a href="https://www.linkedin.com/in/charles-brugh-280371444/"><img src="https://img.shields.io/badge/LinkedIn-Charles%20Brugh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -32,9 +32,9 @@ Network Administration student, GRCC Winter 2027, building Iris, an agent observ
 | **Journal** | Journals first, then cuts |
 | **Retry** | A run cannot retry until a human checks it again |
 | **Rule** | It stops unless a human verifies everything is fine |
-| **Tests** | 84, CI green |
+| **Tests** | 583 collected |
 | **License** | AGPLv3 |
-| **Status** | Observe built, Control and Confirm partly built, Measure next, app mode next, second user next |
+| **Status** | App Mode built, Steer Tier 1 and Tier 2 built, spend caps built, Verify local file and SQLite built, second user next |
 
 ---
 
@@ -42,7 +42,7 @@ Network Administration student, GRCC Winter 2027, building Iris, an agent observ
 
 | Repo | What it is |
 |---|---|
-| [python-builds](https://github.com/Hogathos/python-builds) | Small Python builds, one folder per project. Iris, an agent observability proxy, local-first, metadata only, Watch / Verify / Steer / Meter, plus calculators and HOI4 tools. |
+| [iris](https://github.com/Hogathos/iris) | Verification harness for AI agents. Watch, Verify, Steer, Meter, local-first, metadata only. AGPL-3.0. |
 | [hoi4.py](https://github.com/Hogathos/hoi4.py) | Python library for parsing HOI4 save files, binary or plain text, plotting useful information from them. |
 | [Model-Testing](https://github.com/Hogathos/Model-Testing) | A place where I put the models I mess around with. |
 
@@ -52,9 +52,9 @@ Network Administration student, GRCC Winter 2027, building Iris, an agent observ
 
 | Now | Next |
 |---|---|
-| Agentic Ops | Steer Tier 2, devtool, app mode |
-| DevOps | Verify S3, Postgres, Stripe, then GitHub / Slack / Gmail / Notion |
-| Network Administration | Network+, Python, ALEKS, GRCC |
+| Agentic Ops | Sealforge, my own IDE for agent work |
+| DevOps | Second-user test for Iris |
+| Network Administration | GRCC Winter 2027, Network+ |
 
 ---
 
