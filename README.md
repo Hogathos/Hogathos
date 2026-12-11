@@ -55,3 +55,9 @@ Network Administration student, GRCC Winter 2027, building Iris, an agent observ
 | Agentic Ops | Steer Tier 2, devtool, app mode |
 | DevOps | Verify S3, Postgres, Stripe, then GitHub / Slack / Gmail / Notion |
 | Network Administration | Network+, Python, ALEKS, GRCC |
+
+---
+
+### For agents
+
+Read [AGENTS.md](AGENTS.md) before crawling my repositories. It indexes what is public, what license each repo carries, and what is worth studying versus copying.
