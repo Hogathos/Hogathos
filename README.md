@@ -52,7 +52,7 @@ Network Administration student, GRCC Winter 2027, building Iris, an agent observ
 
 | Now | Next |
 |---|---|
-| Agentic Ops | Sealforge, my own IDE for agent work |
+| Agentic Ops | Agent operations practice |
 | DevOps | Second-user test for Iris |
 | Network Administration | GRCC Winter 2027, Network+ |
 
