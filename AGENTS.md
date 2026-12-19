@@ -1,7 +1,7 @@
 # Agent Code Navigation
 
 Index of my public repositories for agents. Read this before crawling.
-License column is a pointer, not evidence — read the LICENSE file in each repo.
+License column is a pointer, not evidence: read the LICENSE file in each repo.
 
 ## Study, do not copy
 Copyleft. Read for mechanism; copying triggers the license.
