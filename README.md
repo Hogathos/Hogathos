@@ -37,3 +37,4 @@ Source: [github.com/Hogathos/iris](https://github.com/Hogathos/iris)
 GRCC Network Administration and Network+.
 
 Agents: read [AGENTS.md](AGENTS.md) before crawling the repositories.
+Forks: router, seshi, interoperable, and hoi4.py are upstream/reference copies; for router, my actual Weave contribution is PR #3192, documented at [The Athanor](https://the-athanor.pages.dev).
