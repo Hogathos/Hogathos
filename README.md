@@ -24,7 +24,7 @@ No score. No LLM judge. Logs metadata only.
 BUILT    App Mode. Pause, redirect, stop all. Spend caps.
          Verify: local files and SQLite.
 NEXT     A second user.
-TESTS    583 collected.
+TESTS    518 collected.
 LICENSE  AGPL-3.0.
 ```
 
