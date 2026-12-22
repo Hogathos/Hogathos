@@ -3,7 +3,7 @@
 Charles Brugh. Incoming GRCC Network Administration A.A.A.S. student, Winter 2027.
 Sysadmin to DevOps to agent operations.
 
-[The Athanor](https://the-athanor.pages.dev) · [Substack](https://substack.com/@thehogsanctuary) · [LinkedIn](https://www.linkedin.com/in/charles-brugh-280371444/) · [Ko-fi](https://ko-fi.com/thehog33)
+[The Athanor](https://the-athanor.pages.dev) · [Substack](https://substack.com/@thehogsanctuary) · [LinkedIn](https://www.linkedin.com/in/charles-brugh-280371444/) · [Ko-fi](https://ko-fi.com/thehog33) · [GitHub Sponsors](https://github.com/sponsors/Hogathos)
 
 ---
 
@@ -24,7 +24,7 @@ No score. No LLM judge. Logs metadata only.
 BUILT    App Mode. Pause, redirect, stop all. Spend caps.
          Verify: local files and SQLite.
 NEXT     A second user.
-TESTS    518 collected.
+TESTS    622 collected.
 LICENSE  AGPL-3.0.
 ```
 
